@@ -52,3 +52,13 @@ Druhá verzia redizajnu (11. 10. 2026). Prvá verzia mala rovnaké poradie a typ
 
 ## Fotky (`assets/img/`)
 Všetky z aboutcars.sk/wp-content/uploads (WhatsApp fotky z 12.–18. 3. 2026, logo, favicon). Zmenšené a prevedené do WebP. Stock pozadie `page-title-bg.jpg` a ikony z témy (2022) nie sú použité.
+
+### Výmena fotiek (7. 12. 2026)
+Klient poslal 9 nových fotiek (WhatsApp, 6. 12. 2026) a chcel odstrániť fotky so starým Ivecom a Fordami. Vymenené:
+- `hero-autoprepravnik.webp` (úvod, hero) — Volvo s naloženými autami pri západe slnka, 1800 × 1350.
+- `preprava-suv.webp` (úvod, Preprava; nahrádza `vozovy-park.webp`) — naložený náves so SUV.
+- `autoprepravnik-nalozeny.webp` (O nás) — Volvo s naloženými SUV.
+- `preprava-noc.webp` (Služby) — naložená súprava v noci.
+- `preprava-vozidiel.webp` (služba Preprava vozidiel, banner) — celá súprava z boku, orezaná na pás 1800 × 648.
+- `og-aboutcars.jpg` 1200 × 630 — nový obrázok pre zdieľanie; `og:image` je teraz absolútna URL (predtým relatívna WebP, ktorú Facebook/LinkedIn nenačítajú).
+Zostáva stará fotka `audit-vozidla.webp` (SUV, staré Iveco je len v pozadí). Nepoužité nové fotky: prázdne Volvo pod Tatrami (2×), modrý pickup (2×, jedna s reklamou Blynkr).
